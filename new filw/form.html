@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Заказать EVA коврики</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      min-height: 100vh;
+      background: url('img/bg.jpg') no-repeat center/cover; /* ставь картинку сюда */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Blur Overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      backdrop-filter: blur(8px);
+      background: rgba(255,255,255,0.4);
+      z-index: 0;
+    }
+
+    .form-container {
+      position: relative;
+      z-index: 1;
+      max-width: 600px;
+      width: 90%;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+
+    .form-container h2 {
+      margin-bottom: 20px;
+    }
+
+    .form-row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+
+    .form-row input {
+      flex: 1;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    textarea {
+      width: 100%;
+      padding: 10px;
+      min-height: 80px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      margin-bottom: 15px;
+    }
+
+    .btn {
+      padding: 12px 24px;
+      background: linear-gradient(90deg, #ff0080, #7928ca);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .back-link {
+      display: block;
+      margin-top: 15px;
+      color: #333;
+      text-decoration: none;
+    }
+
+    @media (max-width: 576px) {
+      .form-row {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Форма заявки</h2>
+    <form>
+      <div class="form-row">
+        <input type="text" placeholder="Ваше имя">
+        <input type="email" placeholder="Ваш e-mail">
+      </div>
+      <textarea placeholder="Ваше сообщение (марка автомобиля, цвет ковриков, номер телефона)"></textarea>
+      <button type="submit" class="btn">Отправить</button>
+    </form>
+    <a href="index.html" class="back-link">← Вернуться на главную</a>
+  </div>
+</body>
+</html>

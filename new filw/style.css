@@ -1,0 +1,245 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+}
+
+.container {
+  margin: 0 auto;
+  padding: 0 143px;
+  max-width: 1440px;
+}
+
+.header {
+  max-width: 1440px;
+}
+
+.nav {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 0;
+}
+
+.nav ul {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav img {
+  width: 200px;
+  height: auto;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding: 80px 0;
+}
+
+.hero-text {
+  width: 52%;
+  max-width: 720px;
+  margin-left: 122px;
+}
+
+.hero-img {
+  width: 44%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.hero-img img {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+}
+
+.hero-text .btn {
+  margin-top: 18px;
+  padding: 12px 24px;
+  background: linear-gradient(90deg, #a000c8, #4a00e0);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.about {
+  text-align: center;
+  padding: 80px 0;
+}
+
+.about h2 {
+  font-size: 28px;
+  margin-bottom: 50px;
+}
+
+.about-cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.card {
+  flex: 1;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.card h3 {
+  margin: 15px 0;
+}
+
+/* Gradient EVA text */
+.eva {
+  background: linear-gradient(90deg, #a000c8, #4a00e0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  font-weight: bold;
+}
+
+/* Reviews Section */
+.reviews {
+  background: linear-gradient(90deg, #f5d0ff, #d0d8ff);
+  padding: 100px 0 60px;
+}
+
+.reviews-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: -60px;
+}
+
+.review {
+  flex: 1;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 40px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  position: relative;
+}
+
+.review .avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  position: absolute;
+  top: -48px;
+  border: 6px solid #fff;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+  background: #fff;
+}
+
+.review p {
+  line-height: 1.4;
+  font-size: 15px;
+  color: #222;
+  margin-top: 60px;
+}
+
+/* Footer */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px 0;
+  font-size: 14px;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.footer-left p {
+  margin-bottom: 10px;
+}
+
+.social-icon {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.footer-center p,
+.footer-right p {
+  margin-bottom: 6px;
+}
+
+
+/* -------- Tablet Styles -------- */
+@media (max-width:992px){
+  .container{
+    padding: 0 60px;
+  }
+  .nav ul{
+    display: none;
+  }
+  .about-cards{
+    flex-direction: column;
+    gap: 40px;
+  }
+  .reviews-container{
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+  }
+  .review{
+    max-width: 500px;
+    width: 100%;
+  }
+  .footer{
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+}
+
+/* -------- Mobile Styles -------- */
+@media (max-width:768px){
+  .container{
+    padding: 0 20px;
+  }
+  .hero{
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+  .hero-text{
+    margin-left: 0;
+    width: 100%;
+  }
+  .hero-img{
+    justify-content: center;
+    width: 100%;
+  }
+  .about h2{
+    font-size: 24px;
+  }
+  .reviews{
+    padding: 60px 0;
+  }
+  .review{
+    padding: 50px 20px 20px;
+  }
+}
